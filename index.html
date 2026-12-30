@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saulo Benedetti | Desenvolvedor Full Stack Java</title>
+<meta name="description" content="Portfólio de Saulo Benedetti, desenvolvedor full stack em Chapecó, SC. Java, Spring Boot, Angular, performance e bancos de dados.">
+<meta name="theme-color" content="#07313b">
+<!-- Troque o endereço abaixo se publicar em outro domínio -->
+<link rel="canonical" href="https://benedettisaulo.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://benedettisaulo.github.io/">
+<meta property="og:title" content="Saulo Benedetti | Full Stack Java Developer">
+<meta property="og:description" content="Java, Spring Boot, Angular. Experiência e projetos · Experience and projects.">
+<meta property="og:image" content="https://benedettisaulo.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#projetos" data-i18n="skip">Pular para os projetos</a>
+
+<div class="hero">
+  <header class="wrap top">
+    <a class="name" href="#">Saulo Benedetti</a>
+    <nav aria-label="Principal" data-i18n-label="navLabel">
+      <a href="#experiencia" data-i18n="navExp">Experiência</a>
+      <a href="#projetos" data-i18n="navProjects">Projetos</a>
+      <a href="#sobre" data-i18n="navAbout">Sobre</a>
+      <a href="#contato" data-i18n="navContact">Contato</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" data-lang="pt" lang="pt-BR" aria-label="Português" aria-pressed="true">PT</button>
+      <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+    </div>
+  </header>
+
+  <main id="inicio" class="wrap intro">
+    <h1 data-i18n="headline">Back-end em Java que aguenta o pico.</h1>
+    <div>
+      <p data-i18n="lead">Sou Saulo Benedetti, desenvolvedor full stack em Chapecó, SC. Há mais de 4 anos crio sistemas para varejo e construção civil com Java, Spring Boot e Angular.</p>
+      <p class="actions">
+        <a class="btn" href="#contato" data-i18n="ctaContact">Entrar em contato</a>
+        <a class="link" href="https://github.com/BenedettiSaulo" data-i18n="ctaGithub">Ver o GitHub</a>
+      </p>
+    </div>
+  </main>
+
+  <section class="wrap sim" aria-labelledby="sim-title">
+    <div class="sim-bar">
+      <h2 id="sim-title" data-i18n="simTitle">O que acontece quando todo mundo conecta ao mesmo tempo?</h2>
+      <div class="controls">
+        <div class="seg" role="group" aria-label="Cenário" data-i18n-label="simGroup">
+          <button type="button" id="mode-direct" aria-pressed="true" data-i18n="simDirect">Sem pool</button>
+          <button type="button" id="mode-pool" aria-pressed="false" data-i18n="simPool">Com pool</button>
+        </div>
+        <button type="button" id="storm" class="btn hot" data-i18n="simStorm">Disparar pico</button>
+      </div>
+    </div>
+    <canvas id="stage" role="img" aria-label="Animação de clientes abrindo conexões com um banco PostgreSQL" data-i18n-label="simAlt"></canvas>
+    <div class="sim-foot">
+      <dl>
+        <div><dt data-i18n="simActive">Conexões no banco</dt><dd id="n-active">0</dd></div>
+        <div><dt data-i18n="simQueue">Na fila</dt><dd id="n-queue">0</dd></div>
+        <div><dt data-i18n="simRefused">Recusadas</dt><dd id="n-refused">0</dd></div>
+      </dl>
+      <p data-i18n="simNote">Simulação ilustrativa do problema que estudei no TCC. Os números não são resultados do experimento.</p>
+    </div>
+  </section>
+</div>
+
+<section id="experiencia" class="wrap exp">
+  <h2 data-i18n="expTitle">Experiência</h2>
+  <article>
+    <header>
+      <h3>CISS</h3>
+      <p class="role" data-i18n="cissRole">Desenvolvedor Full Stack Pleno</p>
+      <p class="tech" data-i18n="cissWhen">jan. 2026 até hoje</p>
+    </header>
+    <div>
+      <p data-i18n="cissIntro">Desenvolvo a Recepção Inteligente de Mercadorias, solução integrada ao ERP que confere automaticamente as notas fiscais do varejo com os pedidos de compra.</p>
+      <ul>
+        <li data-i18n="ciss1">APIs REST e WebSocket para painéis em tempo real, com Java 17 e Spring Boot.</li>
+        <li data-i18n="ciss2">Processador assíncrono que valida notas em paralelo e isola a falha de cada uma.</li>
+        <li data-i18n="ciss3">Micro-frontend em Angular 17 e investigação de problemas em produção por logs e métricas.</li>
+      </ul>
+      <p class="tech">Java 17, Spring Boot, Angular, IBM DB2, Redis, Docker, GitLab CI</p>
+    </div>
+  </article>
+  <article>
+    <header>
+      <h3>Skkavo Sistemas</h3>
+      <p class="role" data-i18n="skkRole">Desenvolvedor Full Stack Pleno e referência técnica</p>
+      <p class="tech" data-i18n="skkWhen">jan. 2025 a jan. 2026</p>
+    </header>
+    <div>
+      <p data-i18n="skkIntro">Em um time de duas pessoas, ajudei a transformar um sistema de orçamentos para construção civil, feito para um cliente, em um produto para o mercado.</p>
+      <figure class="bar">
+        <figcaption data-i18n="barTitle">Tempo de resposta de um relatório crítico</figcaption>
+        <div><span data-i18n="barBefore">Antes</span><i><b style="width:100%"></b></i><strong>11 s</strong></div>
+        <div><span data-i18n="barAfter">Depois</span><i><b class="after" style="width:.5%"></b></i><strong>55 ms</strong></div>
+      </figure>
+      <ul>
+        <li data-i18n="skk1">Decisões de arquitetura e reestruturação do back-end.</li>
+        <li data-i18n="skk2">Testes unitários e de integração implantados do zero.</li>
+        <li data-i18n="skk3">Orientação de um desenvolvedor júnior e code reviews.</li>
+      </ul>
+      <p class="tech">Java 21, Spring Boot, React, JPA / Hibernate, Testcontainers</p>
+    </div>
+  </article>
+  <article>
+    <header>
+      <h3>Sysmo Sistemas</h3>
+      <p class="role" data-i18n="sysRole">Auxiliar de Desenvolvimento, promovido a Desenvolvedor Full Stack Júnior</p>
+      <p class="tech" data-i18n="sysWhen">jul. 2022 a jan. 2025</p>
+    </header>
+    <div>
+      <p data-i18n="sysIntro">Trabalhei no PDV Veraz e no Monitor Veraz, sistemas usados em mais de 10 mil pontos de venda no Brasil.</p>
+      <ul>
+        <li data-i18n="sys1">Microsserviços e APIs REST em Java, com telas em Angular.</li>
+        <li data-i18n="sys2">Tela de monitoramento com consultas paralelas, que reduziu o tempo de resposta.</li>
+        <li data-i18n="sys3">Integração de pinpads, balanças e impressoras fiscais em Windows e Linux.</li>
+      </ul>
+      <p class="tech">Java 17, Spring Boot, Angular, PostgreSQL, Liquibase, SonarQube</p>
+    </div>
+  </article>
+</section>
+
+<section id="projetos" class="wrap projects">
+  <h2 data-i18n="projectsTitle">Projetos</h2>
+
+  <article class="lead-project">
+    <div>
+      <h3 data-i18n="tccTitle">Tempestades de conexões no PostgreSQL</h3>
+      <p data-i18n="tccText1">Meu TCC em Sistemas de Informação (UNOESC, 2026) compara formas de proteger o banco quando muitas requisições abrem conexões ao mesmo tempo.</p>
+      <p data-i18n="tccText2">Montei o ambiente em cinco máquinas virtuais no Proxmox, com carga distribuída no JMeter, scripts que recriam o banco a cada rodada e coleta de CPU, memória e conexões. Qualquer pessoa pode reproduzir os testes pelo repositório.</p>
+      <p class="tech">PostgreSQL 17, Docker, JMeter, Groovy, Shell, Proxmox</p>
+      <a class="link" href="https://github.com/BenedettiSaulo/tcc-tempestade-conexoes" data-i18n="tccLink">Ver o repositório do TCC</a>
+    </div>
+    <div class="routes">
+      <h4 data-i18n="routesTitle">Os quatro caminhos até o banco</h4>
+      <ol>
+        <li><span data-i18n="app">Aplicação</span><i></i><span class="db">PostgreSQL</span></li>
+        <li><span data-i18n="app">Aplicação</span><i></i><b>HAProxy + PgBouncer</b><i></i><span class="db">PostgreSQL</span></li>
+        <li><span data-i18n="app">Aplicação</span><i></i><b>ProxySQL</b><i></i><span class="db">PostgreSQL</span></li>
+        <li><span data-i18n="app">Aplicação</span><i></i><b>Open J Proxy</b><i></i><span class="db">PostgreSQL</span></li>
+      </ol>
+    </div>
+  </article>
+
+  <div class="pair">
+    <article>
+      <div class="visual chat" aria-hidden="true">
+        <p data-i18n="chatQ">Quando será o próximo evento de conversação em inglês?</p>
+        <p data-i18n="chatA">O próximo evento English Conversation + Review Java Code está agendado para 26 de março de 2026, às 20:00 (UTC−3).</p>
+      </div>
+      <h3 data-i18n="jugTitle">Assistente de IA do Brasil JUG</h3>
+      <p data-i18n="jugText">Responde perguntas sobre os eventos da comunidade Java em português ou inglês. Usa RAG: busca vetorial no Oracle Database 26ai e geração de resposta com OCI Generative AI.</p>
+      <p class="tech">Java 21, Spring Boot 3, Oracle 26ai, OCI SDK</p>
+      <a class="link" href="https://github.com/BenedettiSaulo/oracle-ai-assistant" data-i18n="jugLink">Ver o código do assistente</a>
+    </article>
+    <article>
+      <div class="visual board" aria-hidden="true"><div id="sudoku"></div></div>
+      <h3 data-i18n="sudokuTitle">Sudoku nativo para Windows</h3>
+      <p data-i18n="sudokuText">Jogo em JavaFX compilado com GraalVM: roda sem precisar instalar Java. Tem três níveis, tema claro e escuro, desfazer jogada e aviso de erro na hora.</p>
+      <p class="tech">Java 21, JavaFX, GraalVM, Maven</p>
+      <a class="link" href="https://github.com/BenedettiSaulo/sudoku-game" data-i18n="sudokuLink">Ver o código e baixar o jogo</a>
+    </article>
+  </div>
+
+  <h3 class="more-title" data-i18n="moreTitle">Outros repositórios</h3>
+  <ul class="more">
+    <li><a href="https://github.com/BenedettiSaulo/gerador-avaliador-de-simulados-tecnicos" data-i18n="m1t">Simulados técnicos com IA</a><span data-i18n="m1d">Gera questões, corrige respostas e guarda o histórico de quem estuda.</span><small>Python, Streamlit, SQLite</small></li>
+    <li><a href="https://github.com/BenedettiSaulo/batch-processing-users" data-i18n="m2t">Processamento em lote de usuários</a><span data-i18n="m2d">Lê um JSON, descarta e-mails inválidos e grava o restante no banco.</span><small>Spring Batch, JPA, H2</small></li>
+    <li><a href="https://github.com/BenedettiSaulo/regression-knn-mlp-car-price" data-i18n="m3t">Previsão de preço de carros</a><span data-i18n="m3d">Compara regressão linear, KNN e rede neural sobre dados do Kaggle.</span><small>Python, Scikit-Learn</small></li>
+    <li><a href="https://github.com/BenedettiSaulo/crud-games" data-i18n="m4t">Catálogo de jogos</a><span data-i18n="m4d">Cadastro completo de jogos, com dados da API da RAWG.</span><small>React, TypeScript, PHP</small></li>
+    <li><a href="https://github.com/BenedettiSaulo/BatalhaNaval" data-i18n="m5t">Batalha naval</a><span data-i18n="m5d">Jogo no navegador, com a lógica do tabuleiro no servidor.</span><small>Elixir, Phoenix</small></li>
+  </ul>
+</section>
+
+<section id="sobre" class="about">
+  <div class="wrap">
+    <div class="about-text">
+      <h2 data-i18n="aboutTitle">Sobre</h2>
+      <p class="big" data-i18n="about1">Meu ponto mais forte é investigar e resolver problemas: analiso logs e métricas, sigo o fluxo do sistema e corrijo a causa em produção.</p>
+      <p data-i18n="about2">Fora do trabalho, sou um dos administradores da comunidade Brasil JUG e contribuo com o Open J Proxy, projeto open source que também estudei no TCC.</p>
+    </div>
+    <dl class="skills">
+      <div><dt>Back-end</dt><dd>Java, Spring Boot, Spring Security, Spring Batch, JPA / Hibernate, WebSocket</dd></div>
+      <div><dt data-i18n="skTests">Testes</dt><dd>JUnit 5, Mockito, Testcontainers</dd></div>
+      <div><dt data-i18n="skData">Bancos de dados</dt><dd>PostgreSQL, IBM DB2, Oracle, MySQL, Redis, Liquibase</dd></div>
+      <div><dt data-i18n="skInfra">Infraestrutura</dt><dd>Docker, Kubernetes, GitLab CI, SonarQube, AWS, Oracle Cloud</dd></div>
+      <div><dt>Front-end</dt><dd>Angular, React, TypeScript, micro-frontends</dd></div>
+      <div><dt data-i18n="edu">Formação</dt><dd data-i18n="eduD">Bacharelado em Sistemas de Informação, UNOESC, 2026</dd></div>
+      <div><dt data-i18n="cert">Certificações</dt><dd>OCI 2025 Foundations, OCI 2025 AI Foundations</dd></div>
+      <div><dt data-i18n="rec">Comunidade</dt><dd>Oracle ACE Apprentice, OJP Champion</dd></div>
+      <div><dt data-i18n="idi">Idiomas</dt><dd data-i18n="idiD">Português nativo, inglês intermediário</dd></div>
+    </dl>
+  </div>
+</section>
+
+<footer id="contato" class="contact">
+  <div class="wrap">
+    <h2 data-i18n="contactTitle">Vamos conversar?</h2>
+    <p data-i18n="contactText">O caminho mais rápido é o LinkedIn ou o e-mail.</p>
+    <ul>
+      <li><a href="mailto:saulo.benedetti@hotmail.com">saulo.benedetti@hotmail.com</a></li>
+      <li><a href="https://www.linkedin.com/in/saulobenedetti/">LinkedIn</a></li>
+      <li><a href="https://github.com/BenedettiSaulo">GitHub</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="i18n.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
