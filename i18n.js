@@ -11,8 +11,9 @@ const EN = {
   headline: "Java back ends that hold up under load.",
   lead: "I'm Saulo Benedetti, a full stack developer in Chapecó, Brazil. For more than 4 years I've built systems for retail and construction with Java, Spring Boot and Angular.",
   ctaContact: "Get in touch",
-  ctaCv: "Résumé (in Portuguese)",
-  contactCv: "Résumé (PDF, in Portuguese)",
+  ctaCv: "See résumé",
+  contactCv: "Résumé (PDF)",
+  cvFile: "cv-saulo-benedetti-en.pdf",
   photoAlt: "Photo of Saulo Benedetti",
   ctaGithub: "GitHub",
 
