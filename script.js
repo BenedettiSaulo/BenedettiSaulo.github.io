@@ -7,9 +7,11 @@ const PT = {
   cvDb: "PostgreSQL: máx. 100",
 };
 const texts = document.querySelectorAll("[data-i18n]");
+const alts = document.querySelectorAll("[data-i18n-alt]");
 const labels = document.querySelectorAll("[data-i18n-label]");
 texts.forEach((el) => { PT[el.dataset.i18n] = el.textContent; });
 labels.forEach((el) => { PT[el.dataset.i18nLabel] = el.getAttribute("aria-label"); });
+alts.forEach((el) => { PT[el.dataset.i18nAlt] = el.alt; });
 
 let dict = PT;
 
@@ -20,6 +22,7 @@ function setLang(lang) {
   document.querySelector("meta[name=description]").content = dict.docDescription;
   texts.forEach((el) => { el.textContent = dict[el.dataset.i18n]; });
   labels.forEach((el) => { el.setAttribute("aria-label", dict[el.dataset.i18nLabel]); });
+  alts.forEach((el) => { el.alt = dict[el.dataset.i18nAlt]; });
   document.querySelectorAll("[data-lang]").forEach((b) => {
     b.setAttribute("aria-pressed", String(b.dataset.lang === lang));
   });

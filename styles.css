@@ -134,6 +134,8 @@ article .link { margin-top: 10px; color: var(--action); }
 .skills div:last-child { border-bottom: 1px solid light-dark(#8fc4c1, #2b5560); }
 .skills dt { font-weight: 640; }
 
+.photo { display: block; width: 100%; height: auto; margin-top: 32px; border-radius: 10px; }
+
 /* Contato */
 .contact { background: var(--petrol); color: #f1f8f8; padding-block: clamp(56px, 7vw, 96px); }
 .contact p { margin-top: 12px; color: #d3e5e7; }

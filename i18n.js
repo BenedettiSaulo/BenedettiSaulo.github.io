@@ -11,7 +11,10 @@ const EN = {
   headline: "Java back ends that hold up under load.",
   lead: "I'm Saulo Benedetti, a full stack developer in Chapecó, Brazil. For more than 4 years I've built systems for retail and construction with Java, Spring Boot and Angular.",
   ctaContact: "Get in touch",
-  ctaGithub: "See my GitHub",
+  ctaCv: "Résumé (in Portuguese)",
+  contactCv: "Résumé (PDF, in Portuguese)",
+  photoAlt: "Photo of Saulo Benedetti",
+  ctaGithub: "GitHub",
 
   simTitle: "What happens when everyone connects at once?",
   simGroup: "Scenario",
